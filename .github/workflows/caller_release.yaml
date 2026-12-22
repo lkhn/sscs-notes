@@ -3,7 +3,7 @@
 name: Release
 
 permissions: {}
-cache-mode: none
+cache-mode: read
 
 on:
   workflow_dispatch:
